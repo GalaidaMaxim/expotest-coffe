@@ -1,4 +1,31 @@
 {
-  "name": "expotest",
-  "slug": "expotest"
+  "expo": {
+    "name": "expotest",
+    "slug": "testexpo",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "package": "com.galaida.testexpo"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "f1e89cc3-c699-40b3-b7fc-2c70bb795c73"
+      }
+    },
+    "owner": "galaida"
+  }
 }

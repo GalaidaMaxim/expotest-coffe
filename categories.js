@@ -1,0 +1,40 @@
+export const coffee = {
+  latte: [
+    "Vanilla Latte",
+    "Caramel Latte",
+    "Hazelnut Latte",
+    "Coconut Latte",
+    "Honey Latte",
+    "Almond Latte",
+    "Chocolate Latte",
+    "Lavender Latte",
+    "Pistachio Latte",
+    "Cinnamon Latte",
+  ],
+
+  macchiato: [
+    "Classic Macchiato",
+    "Caramel Macchiato",
+    "Vanilla Macchiato",
+    "Hazelnut Macchiato",
+    "Chocolate Macchiato",
+    "Almond Macchiato",
+    "Salted Caramel Macchiato",
+    "Coconut Macchiato",
+    "Honey Macchiato",
+    "Pistachio Macchiato",
+  ],
+
+  americano: [
+    "Classic Americano",
+    "Long Black",
+    "Iced Americano",
+    "Honey Americano",
+    "Citrus Americano",
+    "Vanilla Americano",
+    "Orange Americano",
+    "Cinnamon Americano",
+    "Cold Brew Americano",
+    "Sparkling Americano",
+  ],
+};
